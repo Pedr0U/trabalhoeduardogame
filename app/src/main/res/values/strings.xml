@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Mini Platform Adventure</string>
+    <string name="title_main">Mini Platform Adventure</string>
+    <string name="subtitle_main">Aventura em Plataforma 2D</string>
+    <string name="btn_play">Jogar</string>
+    <string name="btn_how_to_play">Como jogar</string>
+    <string name="label_phase">Fase</string>
+    <string name="label_record">Recorde</string>
+    <string name="label_tilt">Controle por inclinacao (acelerometro)</string>
+    <string name="label_sound">Som</string>
+    <string name="hint_tilt">Ative para mover o personagem inclinando o celular.</string>
+    <string name="how_to_play_title">Como jogar</string>
+    <string name="how_to_play_message">- Use as setas na tela para mover.\n- Toque no botao de pulo para saltar.\n- Colete moedas para ganhar pontos.\n- Evite inimigos e buracos.\n- Chegue na bandeira para completar a fase.\n- Ative o controle por inclinacao para mover inclinando o celular.</string>
+    <string name="ok">OK</string>
+    <string name="author_credit">Pedro de Souza Oliveira - Programacao III</string>
+</resources>
